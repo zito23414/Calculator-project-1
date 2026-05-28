@@ -1,0 +1,89 @@
+@keyframes pop {
+  0% {
+ transform: scale(1);
+  }
+  30% {
+    transform: scale(1.1);
+  }
+  100% {
+     transform: scale(1);
+  }
+}
+.display { 
+  animation-name: pop;
+}
+body {
+  margin: 0;
+  background: linear-gradient(to right, black 0%, white 50%, black 100%);
+}
+
+#container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+   height: 100vh;
+}
+.displayContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  border: 1px solid black;
+  min-height: 6vh;
+}
+#display { 
+  font-size: 25px;
+}
+#btncontainer {
+    display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-template-rows: repeat(5, 60px);
+  border: 3px color solid black;
+  gap: 2px;
+
+}
+.dlt {
+  text-align:  center;
+  background-color: red;
+  color: white;
+  border: 3px solid lightcoral;
+}
+#dlt {
+  font-size: 11px;
+}
+.calculate {
+  background-color: green;
+  color: white; 
+  grid-column: 2 / span 3;
+  border: 3px solid cadetblue;
+}
+#calculate {
+  font-size: 35px;
+}
+button {
+  font-size: 15px;
+  transition: all 0.15s ease;
+}
+.clear {  
+   background-color: lightgoldenrodyellow;
+  color: black;
+  border: 2px solid yellow;}
+#clear {
+  font-size: 18px;
+}
+.active {
+  background-color: black;
+  color: white;
+  border: 3px solid gray;
+font-size: 15px;
+  background-color: black;
+  color: white;
+  transform: scale(0.90);
+}
+.oldoperation {
+ font-size: 15px;
+ color: black;
+ animation-name: pop;
+ animation-duration: 0.3s;
+ animation-timing-function: ease;
+}
